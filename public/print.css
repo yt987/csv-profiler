@@ -1,0 +1,13 @@
+@page { margin: 1cm; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: #111; }
+.no-print { display: none !important; }
+.container { max-width: 100%; padding: 0; }
+header { border-bottom: 1px solid #ddd; margin-bottom: 12px; padding-bottom: 8px; }
+h1 { font-size: 20pt; margin: 0 0 4px 0; }
+h2 { font-size: 14pt; margin: 12px 0 6px; }
+.grid { display: grid; gap: 8px; grid-template-columns: repeat(4, 1fr); }
+.card { border: 1px solid #ddd; padding: 8px; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #eee; text-align: left; padding: 6px; font-size: 10pt; }
+.small { font-size: 9pt; color: #555; }
+.chart { height: 220px; }
