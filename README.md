@@ -1,34 +1,38 @@
-# CSV Profiler (Local‑First)
+CSV Profiler is a local-first web app that helps you understand a dataset quickly. Drop a CSV file in the browser, explore the structure and key statistics, and export a clean PDF report. Everything runs on your device — no uploads, no accounts.
 
-A clean, private CSV profiler you can run in your browser. Drop a CSV and get:
-- Schema + types
-- Missingness and distinct counts
-- Numeric summaries (min/mean/median/max/std)
-- Histograms (numeric), top categories (categorical)
-- Correlation heatmap (numeric columns)
-- Print‑to‑PDF report
+**Live site:** https://yt987.github.io/csv-profiler/
 
-**Local-first**: files never leave the browser. No servers, no tracking.
+## Overview
+CSV Profiler is for the first look at a dataset. It shows you what columns are present, how complete they are, how numbers are distributed, and what categories are common. It includes a correlation heatmap for numeric columns and a scrollable preview of the rows. You can also export a polished PDF profile.
 
-## Run locally
-```bash
+## Features
+- Drag and drop or select a CSV with a header row
+- Row and column counts with missing and distinct values
+- Inferred column types (numeric, categorical, date, boolean, text)
+- Numeric summaries with histograms (min, mean, median, max, standard deviation)
+- Top categories for non-numeric columns
+- Correlation heatmap for numeric columns
+- Data preview of the first rows
+- Export Report button for a print-ready PDF
+- All processing happens locally in your browser
+
+## Setup
+git clone https://github.com/yt987/csv-profiler.git
+cd csv-profiler
 npm install
 npm run dev
-```
 
 ## Build
-```bash
 npm run build
 npm run preview
-```
 
-## Deploy to GitHub Pages
-1. Create a new public repo and push this project.
-2. Set a repository secret named `VITE_BASE_PATH` to `/<your-repo-name>/` (for project pages).
-3. Enable Pages in Settings → Pages (Source: GitHub Actions).
-4. Push to `main`; the included workflow deploys automatically.
+## Technologies
+React  
+TypeScript  
+Vite  
+Papa Parse  
+SVG charts  
+print-focused CSS  
 
-## Notes
-- For large CSVs, profiling runs in the browser; performance depends on your machine.
-- Correlations are computed for numeric columns only.
-- Print a report via the **Export Report** button (uses print CSS).
+## License
+MIT
