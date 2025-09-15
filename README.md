@@ -1,5 +1,3 @@
-CSV Profiler is a local-first web app that helps you understand a dataset quickly. Drop a CSV file in the browser, explore the structure and key statistics, and export a clean PDF report. Everything runs on your device — no uploads, no accounts.
-
 **Live site:** https://yt987.github.io/csv-profiler/
 
 ## Overview
@@ -17,14 +15,14 @@ CSV Profiler is for the first look at a dataset. It shows you what columns are p
 - All processing happens locally in your browser
 
 ## Setup
-git clone https://github.com/yt987/csv-profiler.git
-cd csv-profiler
-npm install
-npm run dev
+git clone https://github.com/yt987/csv-profiler.git  
+cd csv-profiler  
+npm install  
+npm run dev  
 
 ## Build
-npm run build
-npm run preview
+npm run build  
+npm run preview  
 
 ## Technologies
 React  
